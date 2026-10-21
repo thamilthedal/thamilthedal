@@ -28,7 +28,8 @@ I love programming for,
 - **_foamToFluent2D_**: Mesh conversion tool for converting all structured 2.5D meshes in OpenFOAM into 2D meshes for ANSYS Fluent (polyMesh to .msh)
 
 ## Publications
-- Murugan, T., Agrawal, A., & Saha, S. K.,, "Proposal of a turbulent Prandtl number model for predicting heat transfer deterioration in supercritical flows", _Physics of Fluids_, vol. 37, no. 9, September 2025, https://doi.org/10.1063/5.0284649.
+- T. Murugan, A. Agrawal, and S. K. Saha, “Numerical Analysis of Pulsatile Flow of Supercritical Fluids Through a Vertical Pipe,” _Heat Transfer_, pp.1-16, October 2026, https://doi.org/10.1002/htj.70399.
+- Murugan, T., Agrawal, A., & Saha, S. K., "Proposal of a turbulent Prandtl number model for predicting heat transfer deterioration in supercritical flows", _Physics of Fluids_, vol. 37, no. 9, September 2025, https://doi.org/10.1063/5.0284649.
 - Murugan, T., Raj, A. K., Agrawal, A., & Saha, S. K., "Study on Convective Heat Transfer of Supercritical Water in Annular Square Channel", _Heat Transfer Engineering_, vol. 44, no. 20, pp. 1847–1863, 2023, https://doi.org/10.1080/01457632.2022.2162012.
 
 \#Turbulence \#CFD \#Supercritical #Heat-transfer #Aerodynamics
