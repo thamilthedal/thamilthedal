@@ -1,7 +1,7 @@
 ### Hi there 👋 I'm Thamil.
 
-I'm a PhD candidate working on the supercritical water flow and heat transfer studies under Prof. Sandip K Saha and Prof. Amit Agrawal at IIT Bombay.
-My works involves improving turbulence modelling in accurately capturing heat transfer behaviour in supercritical conditions.
+I have done PhD on the supercritical water flow and heat transfer studies under Prof. Sandip K Saha and Prof. Amit Agrawal at IIT Bombay.
+My works involved improving turbulence modelling in accurately capturing heat transfer behaviour in supercritical conditions, and I defended my thesis on November 19, 2026.
 
 I love programming for,
 - Postprocessing and Data Visualization
