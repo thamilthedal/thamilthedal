@@ -10,8 +10,8 @@ I love programming for,
 - Fun!
 
 ## Currently Working on
-- Building a CFD-Post replacement but as a CLI tool initially, for large scale automation of postprocessing, then build a GUI layer on top of it.
-- Building a journal file from ANSYS Fluent case file for easier automation of cases within supercritical CLI
+- **_H5CFD_CLI_**: Building a CFD-Post replacement but as a CLI tool initially, for large scale automation of postprocessing, then build a GUI layer on top of it.
+- **_journal_py_**: Building a journal file from ANSYS Fluent case file for easier automation of cases within supercritical CLI
 - **_foamMeshToFluent3D_** and optimize it to run faster than in-built OpenFOAM converter
 - parametric study in supercritical CLI for batching multiple cases.
 - Learning to work on CHAPSim to run DNS on supercritical heat transfer.
